@@ -1,8 +1,8 @@
-# Brain-Tumor-Prediction-Model [Deprecated]
+# Brain-Tumor-Prediction-Model [DEPRECATED]
 
-> [!WARNING]
-> **Repository Superceded**: This repository was an initial shell configuration.
-> 
-> The active, fully implemented codebase for MRI Brain Tumor Detection (PyTorch CNN + Streamlit UI) is maintained at:
-> 
-> 👉 **[SanyogSingh07 / AI-Brain-Tumor-Detection](https://github.com/SanyogSingh07/AI-Brain-Tumor-Detection)**
+> [!NOTE]
+> **Repository Deprecation Redirect Notice**:  
+> This early repository shell has been superseded by the updated flagship implementation:  
+> 👉 **[AI-Brain-Tumor-Detection](https://github.com/SanyogSingh07/AI-Brain-Tumor-Detection)**
+
+Please refer to [`AI-Brain-Tumor-Detection`](https://github.com/SanyogSingh07/AI-Brain-Tumor-Detection) for complete PyTorch CNN source code, data preprocessing, and Streamlit inference dashboard.
